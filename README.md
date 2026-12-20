@@ -1,3 +1,4 @@
+
 # NirmanSetu – A Construction Management & Monitoring Platform
 
 BCA final-year project. NirmanSetu connects **clients, contractors, architects, workers, suppliers, government officers and an admin** on one platform: online project posting, contractor proposals, professional discovery, progress monitoring, messaging and government monitoring.
@@ -98,4 +99,4 @@ With the backend running (and `npm run db:seed-demo` done once):
 | `Access denied for user 'root'` | `DB_PASSWORD` in `.env` is wrong. Fresh Homebrew MySQL has no root password – leave it empty. |
 | `Could not connect to MySQL: ECONNREFUSED` | MySQL is not running: `brew services start mysql`. |
 | Frontend shows "Cannot reach the server" | Backend is not running, or its port differs from `BACKEND` in `frontend/vite.config.js`. |
-| `Unknown database 'nirmansetu'` | Run `npm run db:init` in `backend`. |
+| `Unknown database 'nirmansetu'` | Run `npm run db:init` in `backend`. 
